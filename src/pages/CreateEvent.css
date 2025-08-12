@@ -1,0 +1,45 @@
+/* src/pages/CreateEvent.css */
+.create-event-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+.create-event-container h2 {
+  text-align: center;
+}
+
+.create-event-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-event-container input,
+.create-event-container textarea {
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.create-event-container button {
+  background-color: #008080;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.success-msg {
+  color: green;
+  text-align: center;
+}
+
+.error-msg {
+  color: red;
+  text-align: center;
+}
